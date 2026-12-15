@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-15",
+  "categories": [
+    {
+      "id": "whisper",
+      "title": "Transcripción (voz a texto)",
+      "order": 1
+    },
+    {
+      "id": "segmentation",
+      "title": "Separar hablantes · segmentación",
+      "hint": "Para separar hablantes necesitas 1 modelo de segmentación y 1 de reconocimiento de voz.",
+      "order": 2
+    },
+    {
+      "id": "embedding",
+      "title": "Separar hablantes · reconocimiento de voz",
+      "order": 3
+    },
+    {
+      "id": "vad",
+      "title": "Detección de voz (opcional)",
+      "hint": "Si lo descargas y lo dejas \"En uso\", Whisper omite silencios y ruido al transcribir. Para dejar de usarlo, bórralo.",
+      "order": 4
+    }
+  ],
+  "models": [
+    {
+      "id": "whisper-tiny",
+      "category": "whisper",
+      "name": "Whisper Tiny (multilingüe)",
+      "description": "Muy rápido, precisión básica.",
+      "version": "1",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny.bin",
+      "fileName": "ggml-tiny.bin",
+      "sizeBytes": 77691713,
+      "sha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/openai/whisper/blob/main/LICENSE"
+    },
+    {
+      "id": "whisper-base",
+      "category": "whisper",
+      "name": "Whisper Base (multilingüe)",
+      "description": "Buen equilibrio para móviles modestos.",
+      "version": "1",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin",
+      "fileName": "ggml-base.bin",
+      "sizeBytes": 147951465,
+      "sha256": "60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/openai/whisper/blob/main/LICENSE"
+    },
+    {
+      "id": "whisper-small",
+      "category": "whisper",
+      "name": "Whisper Small (multilingüe)",
+      "description": "Mejor precisión; más lento y pesado.",
+      "version": "1",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.bin",
+      "fileName": "ggml-small.bin",
+      "sizeBytes": 487601967,
+      "sha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/openai/whisper/blob/main/LICENSE",
+      "recommended": true
+    },
+    {
+      "id": "seg-pyannote-3",
+      "category": "segmentation",
+      "name": "Segmentación pyannote 3.0",
+      "description": "Detecta cuándo habla cada persona.",
+      "version": "1",
+      "url": "https://huggingface.co/csukuangfj/sherpa-onnx-pyannote-segmentation-3-0/resolve/main/model.onnx",
+      "fileName": "pyannote-segmentation-3-0.onnx",
+      "sizeBytes": 5992913,
+      "sha256": "220ad67ca923bef2fa91f2390c786097bf305bceb5e261d4af67b38e938e1079",
+      "license": "MIT",
+      "licenseUrl": "https://huggingface.co/csukuangfj/sherpa-onnx-pyannote-segmentation-3-0/blob/main/LICENSE"
+    },
+    {
+      "id": "emb-3dspeaker-eres2net",
+      "category": "embedding",
+      "name": "Voces 3D-Speaker ERes2Net",
+      "description": "Reconoce la voz de cada hablante.",
+      "version": "1",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/3dspeaker_speech_eres2net_base_sv_zh-cn_3dspeaker_16k.onnx",
+      "fileName": "3dspeaker_eres2net_base_zh.onnx",
+      "sizeBytes": 39593762,
+      "sha256": "f1ee61be04000b50392a63442e5dd9feaea7e81dddd494d3647cf1c3d88a1498",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/modelscope/3D-Speaker/blob/main/LICENSE"
+    },
+    {
+      "id": "vad-silero-v6",
+      "category": "vad",
+      "name": "Detección de voz Silero v6.2.0",
+      "description": "Opcional. Omite silencios y ruido (menos frases inventadas).",
+      "version": "1",
+      "url": "https://huggingface.co/ggml-org/whisper-vad/resolve/main/ggml-silero-v6.2.0.bin",
+      "fileName": "ggml-silero-v6.2.0.bin",
+      "sizeBytes": 885098,
+      "sha256": "2aa269b785eeb53a82983a20501ddf7c1d9c48e33ab63a41391ac6c9f7fb6987",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/snakers4/silero-vad/blob/master/LICENSE"
+    }
+  ]
+}
